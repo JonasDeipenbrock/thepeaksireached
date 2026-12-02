@@ -22,7 +22,7 @@ specifiers:
   prettier: 2.8.8
   react: 18.2.0
   react-dom: 18.2.0
-  react-icons: 4.8.0
+  react-icons: 4.12.0
   typescript: 4.9.5
 
 dependencies:
@@ -40,7 +40,7 @@ dependencies:
   next: 12.3.4_hrdbe576m4w26u2yfpqpvbxyky
   react: 18.2.0
   react-dom: 18.2.0_react@18.2.0
-  react-icons: 4.8.0_react@18.2.0
+  react-icons: 4.12.0_react@18.2.0
 
 devDependencies:
   '@types/node': 18.15.3
@@ -3636,8 +3636,8 @@ packages:
       use-sidecar: 1.1.2_pmekkgnqduwlme35zpnqhenc34
     dev: false
 
-  /react-icons/4.8.0_react@18.2.0:
-    resolution: {integrity: sha512-N6+kOLcihDiAnj5Czu637waJqSnwlMNROzVZMhfX68V/9bu9qHaMIJC4UdozWoOk57gahFCNHwVvWzm0MTzRjg==}
+  /react-icons/4.12.0_react@18.2.0:
+    resolution: {integrity: sha512-IBaDuHiShdZqmfc/TwHu6+d6k2ltNCf3AszxNmjJc1KUfXdEeRJOKyNvLmAHaarhzGmTSVygNdyu8/opXv2gaw==}
     peerDependencies:
       react: '*'
     dependencies:
